@@ -1,0 +1,8 @@
+target/
+.vscode/
+.idea/
+*.class
+*.log
+postman/.postman/
+postman/postman/
+postman/Sport Moda - Pruebas funcionales*/
